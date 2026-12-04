@@ -1,4 +1,4 @@
-# WIT-LeRobot Windows Setup
+# WIT-LeRobot Windows Setup (Scroll Down for Mac)
 
 ## Prerequisites
 
