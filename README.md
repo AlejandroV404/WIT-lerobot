@@ -1,6 +1,6 @@
 ## WIT Team Setup
 
-[Windows Installation and Teleoperation Guide](team_setup/README.md)
+[Installation and Teleoperation Guide](team_setup/README.md)
 
 
 
