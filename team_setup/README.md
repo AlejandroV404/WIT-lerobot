@@ -76,3 +76,61 @@ If PowerShell blocks script execution, run:
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 ```
+
+
+## macOS Installation (Hopefully Works)
+
+### Prerequisites
+
+- Git
+- Miniforge (select the appropriate Apple Silicon or Intel installer)
+- VS Code (recommended)
+
+### First-time installation
+
+```bash
+git clone https://github.com/AlejandroV404/WIT-lerobot.git
+cd WIT-lerobot
+bash team_setup/setup.sh
+conda activate lerobot
+```
+
+### Daily usage
+
+Always activate the LeRobot environment when opening a new terminal:
+
+```bash
+conda activate lerobot
+```
+
+Make sure `(lerobot)` appears in your terminal before running LeRobot commands.
+
+### Teleoperation
+
+Connect and power both robot arms, then run:
+
+```bash
+bash team_setup/teleoperate.sh
+```
+
+Enter the serial ports corresponding to the follower and leader arms.
+
+To identify the ports, run:
+
+```bash
+lerobot-find-port
+```
+
+The shared calibration files are automatically loaded by the teleoperation script when using the team's physical robot arms.
+
+Press Ctrl+C to stop teleoperation. Support the follower arm before stopping.
+
+### Troubleshooting
+
+If compiler tools are required, run:
+
+```bash
+xcode-select --install
+```
+
+macOS compatibility is currently experimental and requires hardware testing.
